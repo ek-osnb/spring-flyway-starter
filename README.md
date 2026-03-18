@@ -1,0 +1,1 @@
+# Starter project for Flyway and Spring exercises
